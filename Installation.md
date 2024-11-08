@@ -17,7 +17,7 @@ Some frameworks have dedicated extensions that integrate with vshaxe:
 
 If you want to contribute to vshaxe, or just prefer working directly from source, you can follow these steps to install vshaxe from GitHub.
 
-1. Navigate to the extensions folder (`C:\Users\<username>\.vscode\extensions` on Windows, `~/.vscode/extensions` otherwise)
+1. Navigate to the extensions folder (`C:\Users\<username>\.vscode\extensions` on Windows, `~/.vscode/extensions` otherwise (unix systems can work with symlinks))
 2. Remove the existing marketplace installation of vshaxe if present, since it would override the version checked out from source (a folder named `nadako.vshaxe-<version>`).
 3. Clone this repo, as well as the extension for the `vshaxe-build` build tool:
 
@@ -52,3 +52,14 @@ If you want to contribute to vshaxe, or just prefer working directly from source
 8. To test changes to the extension itself, restart VSCode, reload the window or run a debug instance with <kbd>F5</kbd> ([standard vscode workflow](https://code.visualstudio.com/docs/extensions/debugging-extensions)).
 
 Also to be sure to check out the [vshaxe-debug-tools](https://github.com/vshaxe/vshaxe-debug-tools) extension, which includes some tools to help with the development of vshaxe.
+
+### From Source via VSIX
+
+- doesn't require working in VSCode extensions folder
+- allows testing on other machines
+
+1. in an empty project folder perform steps 3. through 6. from previous section
+2. install [Visual Studio Code Extensions](https://code.visualstudio.com/api/working-with-extensions/publishing-extension)
+3. run `vsce package` -> generates `vshaxe-X.XX.X.vsix`
+4. in VSCode run command `Extensions: Install From VSIX…` and select file from previous step
+5. restart VSCode / reload window to activate
