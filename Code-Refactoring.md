@@ -32,5 +32,3 @@ extracts a piece of code into a new function, placed directly below current fiel
 * to activate select a section of your code and press `Ctrl+.` or click on light bulb and then select "Extract method as `<fieldname>Extract`" (use `Ctrl+Enter` to preview).
 * refactor option is unavailable when selected code starts and ends in two different scopes.
 
-use `Ctrl+Enter` to preview changes
-
