@@ -32,3 +32,14 @@ extracts a piece of code into a new function, placed directly below current fiel
 * to activate select a section of your code and press `Ctrl+.` or click on light bulb and then select "Extract method as `<fieldname>Extract`" (use `Ctrl+Enter` to preview).
 * refactor option is unavailable when selected code starts and ends in two different scopes.
 
+### Extract Constructor Parameters
+
+extracts constructor parameters as fields and adds assignments to constructor. 
+
+![20241202_ExtractConstructorParams](https://github.com/user-attachments/assets/ad5e7780-d708-4a45-8819-d299646b6de9)
+
+* works on constructors with parameters and will extract any parameter that isn't already a field and isn't used in a super call.
+* to activate place cursor on `new` and press `Ctrl+.` or click on light bulb and then select "Extract Constructor Params" (use `Ctrl+Enter` to preview).
+* refactor option is unavailable when there are no parameters or when all parameters are either used in a super call or are fields already.
+
+
