@@ -34,12 +34,21 @@ extracts a piece of code into a new function, placed directly below current fiel
 
 ### Extract Constructor Parameters
 
-extracts constructor parameters as fields and adds assignments to constructor. 
+extracts constructor parameters as fields and adds assignments to constructor. refactor module offers the option to extract parameters either as `var` or as `final` fields.
 
-![20241202_ExtractConstructorParams](https://github.com/user-attachments/assets/ad5e7780-d708-4a45-8819-d299646b6de9)
+![20241203_ExtractConstructorParamsAndVarsToFinals](https://github.com/user-attachments/assets/c0a3084a-3bd7-41e0-bfe9-a436553c3768)
 
 * works on constructors with parameters and will extract any parameter that isn't already a field and isn't used in a super call.
-* to activate place cursor on `new` and press `Ctrl+.` or click on light bulb and then select "Extract Constructor Params" (use `Ctrl+Enter` to preview).
+* to activate place cursor on `new` and press `Ctrl+.` or click on light bulb and then select "Extract Constructor Params as var" or "Extract Constructor Params as final" (use `Ctrl+Enter` to preview).
 * refactor option is unavailable when there are no parameters or when all parameters are either used in a super call or are fields already.
 
 
+### Rewrite Vars to Finals / Rewrite Finals to Vars
+
+rewrites all variables in selection to `var` or `final` depending on which rewrite module was selected.
+
+(see "Extract Constructor Parameters" section for demo)
+
+* works anywhere in file and will change any variable in selected range
+* to activate select a range of code and press `Ctrl+.` or click on light bulb and then select "Rewrite Vars to Finals" or "Rewrite Finals to Vars" (use `Ctrl+Enter` to preview).
+* rewrite option is unavailable when there are no matching variables in selected range
