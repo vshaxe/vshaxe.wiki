@@ -52,3 +52,13 @@ rewrites all variables in selection to `var` or `final` depending on which rewri
 * works anywhere in file and will change any variable in selected range
 * to activate select a range of code and press `Ctrl+.` or click on light bulb and then select "Rewrite Vars to Finals" or "Rewrite Finals to Vars" (use `Ctrl+Enter` to preview).
 * rewrite option is unavailable when there are no matching variables in selected range
+
+### Wrap With Try…Catch
+
+wrap selected code block in a try…catch.
+
+![20241211_WrapWithTryCatch](https://github.com/user-attachments/assets/a9620b71-6e07-4722-8ae4-d963c4798536)
+
+* works on code selections
+* to activate select a range of code and press `Ctrl+.` or click on light bulb and then select "Wrap With Try…Catch" (use `Ctrl+Enter` to preview).
+* refactor option is unavailable when selected code starts and ends in two different scopes.
