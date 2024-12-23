@@ -36,6 +36,7 @@
 - [Formatting](https://github.com/vshaxe/vshaxe/wiki/Formatting)
 - [Extension API](https://github.com/vshaxe/vshaxe/wiki/Extension-API)
 - [Inlay Hints](https://github.com/vshaxe/vshaxe/wiki/Inlay-Hints)
+- [Refactoring](https://github.com/vshaxe/vshaxe/wiki/Code-Refactoring)
 
 **Noteworthy Releases**
 
