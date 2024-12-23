@@ -4,8 +4,9 @@
 
 "Rename symbol" uses [rename](https://github.com/HaxeCheckstyle/haxe-rename) lib to provide all rename and file move information.
 
->**Known issues:**
-> - you need to save all your files before a rename, otherwise positions will be off and your code might break
-> - rename will only look in folders specified via `haxe.renameSourceFolders` config option (defaults to `["src, "source", "Source", "test", "tests"]`), if you use additional source folders, you need to add them, otherwise they won't be included when renaming
+Rename Symbol as well as new [refactoring options](https://github.com/vshaxe/vshaxe/wiki/Code-Refactoring) use new refactor cache which auto-detects your classpaths and updates identifier info while you work on your code. 
+for Haxe versions that don't support `haxe.display.ServerMethods.Contexts` you will still have to configure your classpath manuall via `haxe.renameSourceFolders` config option (defaults to `["src, "source", "Source", "test", "tests"]`).
 
-make sure you preview any changes before appling them.
+you can disable refactor cache by setting `haxe.disableRefactorCache` to true (NOTE: this will also disable all rename and refactoring options).
+
+make sure you preview any changes by pressing <kbd>Ctrl</kbd>+<kbd>Enter</kbd> before applying them.
