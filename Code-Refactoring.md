@@ -1,5 +1,3 @@
-*upcoming features of version 2.33.0:*
-
 ### Extract Type
 
 moves selected type to a new file and tries to update imports of affected modules accordingly.
