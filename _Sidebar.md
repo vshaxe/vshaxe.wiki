@@ -37,6 +37,7 @@
 - [Extension API](https://github.com/vshaxe/vshaxe/wiki/Extension-API)
 - [Inlay Hints](https://github.com/vshaxe/vshaxe/wiki/Inlay-Hints)
 - [Refactoring](https://github.com/vshaxe/vshaxe/wiki/Code-Refactoring)
+- [Inline Values](https://github.com/vshaxe/vshaxe/wiki/Inline-Values)
 
 **Noteworthy Releases**
 
